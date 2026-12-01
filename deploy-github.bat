@@ -1,9 +1,9 @@
 @echo off
 setlocal EnableExtensions
 cd /d "%~dp0"
-title Deploy Generator Prompt Worksheet ke GitHub Pages
+title Deploy Generator Prompt LKPD MA dan MA Kejuruan ke GitHub Pages
 echo ============================================
-echo  Deploy Generator Prompt Worksheet (GitHub)
+echo  Deploy Generator Prompt LKPD MA dan MA Kejuruan (GitHub)
 echo ============================================
 echo.
 
@@ -22,8 +22,8 @@ if "%GHUSER%"=="" (
   exit /b 1
 )
 set "REPO="
-set /p REPO=Nama repository [worksheet-prompt-generator]: 
-if "%REPO%"=="" set "REPO=worksheet-prompt-generator"
+set /p REPO=Nama repository [lkpd-ma-mak]: 
+if "%REPO%"=="" set "REPO=lkpd-ma-mak"
 
 set "GN="
 for /f "delims=" %%A in ('git config user.name 2^>nul') do set "GN=%%A"
@@ -52,7 +52,7 @@ if not exist "Mafaza_GP.png" echo [PERINGATAN] File Mafaza_GP.png tidak ditemuka
 if exist "index.template.html" powershell -NoProfile -Command "$t=[IO.File]::ReadAllText('index.template.html');$t=$t.Replace('__SITE_URL__','%SITE%');[IO.File]::WriteAllText('index.html',$t,(New-Object Text.UTF8Encoding($false)))"
 if errorlevel 1 echo [PERINGATAN] Gagal menyiapkan index.html lewat PowerShell. Pratinjau WhatsApp mungkin tidak muncul.
 git add .
-git commit -m "Deploy generator prompt worksheet"
+git commit -m "Deploy generator prompt LKPD MA dan MA Kejuruan"
 
 where gh >nul 2>nul
 if errorlevel 1 goto MANUAL
