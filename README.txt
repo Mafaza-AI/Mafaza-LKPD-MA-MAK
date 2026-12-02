@@ -26,3 +26,4 @@ Ringkasan versi MA dan MA Kejuruan:
 - Panel Jenis Aktivitas dan Pengaturan Halaman kosong secara default, dengan ceklist Rekomendasi AI di tiap panel. Jumlah per aktivitas memakai spin button (1-50).
 - Jumlah Halaman Isi: kosong = otomatis (soal bentuk pilihan dibagi 10 butir per halaman); diisi = semua aktivitas dibagi ke jumlah halaman itu. Ada centang sampul dan kunci jawaban.
 - Kunci jawaban: prompt gambar (lampirkan halaman isi yang sudah jadi) dan prompt teks yang lebih akurat. Hasil AI tetap perlu diperiksa guru.
+- Materi Sumber (opsional): tempel teks atau unggah DOCX, PDF, TXT (dibaca di browser; DOCX dan PDF butuh internet untuk memuat pembaca file). Jika materi diisi, ceklist Rekomendasi AI memilih aktivitas dan jumlah halaman dari isi materi.
